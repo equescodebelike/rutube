@@ -76,6 +76,6 @@ analyzer:
     # Treat missing required parameters as a warning (not a hint)
     missing_required_param: warning
     # Allow having missing returns
-    missing_return: ignore
+    missing_return: warning
     # Allow having unused imports
-    unused_import: ignore
+    unused_import: warning

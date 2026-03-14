@@ -1,6 +1,6 @@
 name: rutube
 description: "A Flutter package for playing Rutube videos with cross-platform support"
-version: 1.0.0
+version: 1.0.1
 homepage: https://github.com/equescodebelike/rutube
 repository: https://github.com/equescodebelike/rutube
 issue_tracker: https://github.com/equescodebelike/rutube/issues

@@ -1,15 +1,11 @@
-import 'package:flutter/foundation.dart';
-
 /// Checks if the URL is a Rutube video URL
 bool isRutubeUrl(String url) {
-  return url.contains('rutube.ru');
-}
-
-/// Builds the embed URL for Rutube player with autoplay and custom skin
-String buildEmbedUrl(String baseUrl) {
-  final hasQueryParams = baseUrl.contains('?');
-  final separator = hasQueryParams ? '&' : '?';
-  return '$baseUrl${separator}skinColor=e53935&autoplay=1&app=1';
+  try {
+    final uri = Uri.parse(url);
+    return uri.host == 'rutube.ru' || uri.host.endsWith('.rutube.ru');
+  } catch (e) {
+    return false;
+  }
 }
 
 /// Parses Rutube video URLs for embedded player

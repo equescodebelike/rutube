@@ -47,24 +47,6 @@ void main() {
         expect(parseRutubeUrl(input), equals(expected));
       });
     });
-
-    group('buildEmbedUrl', () {
-      test('adds query parameters to URL without existing params', () {
-        const input = 'https://rutube.ru/play/embed/123/';
-        final result = buildEmbedUrl(input);
-        expect(result, contains('skinColor=e53935'));
-        expect(result, contains('autoplay=1'));
-        expect(result, contains('app=1'));
-      });
-
-      test('appends query parameters to URL with existing params', () {
-        const input = 'https://rutube.ru/play/embed/123/?existing=param';
-        final result = buildEmbedUrl(input);
-        expect(result, contains('existing=param'));
-        expect(result, contains('skinColor=e53935'));
-        expect(result, contains('autoplay=1'));
-      });
-    });
   });
 
   group('Rutube Widget Tests', () {
